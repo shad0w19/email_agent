@@ -1,0 +1,12 @@
+beautifulsoup4==4.12.3
+duckduckgo-search==3.9.10
+email-validator==2.2.0
+fastapi==0.115.12
+google-api-python-client==2.164.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
+groq==0.22.0
+pydantic==2.11.1
+pydantic-settings==2.8.1
+tenacity==9.0.0
+uvicorn[standard]==0.34.0

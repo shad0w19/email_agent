@@ -1,0 +1,18 @@
+.env
+*.log
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+
+# Gmail / API secrets
+backend/.env
+backend/token.json
+backend/credentials.json
+
+# Coverage and tooling
+.coverage
+htmlcov/
